@@ -20,7 +20,6 @@
     <br>
     <img src="https://github.com/NimaDaniels/NimaDaniels/blob/Main.Project/pictures/git.png" alt="git" width="150" />
     <img src="https://github.com/NimaDaniels/NimaDaniels/blob/Main.Project/pictures/adobe_photoshop.png" alt="photoshop_basics" width="100" />
-    <br>
     <img src="https://github.com/NimaDaniels/NimaDaniels/blob/Main.Project/pictures/html5.png" alt="photoshop_basics" width="100" />
     <img src="https://github.com/NimaDaniels/NimaDaniels/blob/Main.Project/pictures/css.png" alt="photoshop_basics" width="100" />
     
